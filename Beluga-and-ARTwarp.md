@@ -1,3 +1,11 @@
+# Installation
+1. To use the source code versions of Beluga and ARTwarp in MATLAB, you need [MATLAB 2015a or earlier](https://www.mathworks.com/downloads/web_downloads/get_release?release=R2015a).
+    * Once you have that installed, you can find the source code for both programs [here](https://soundanalysis.wp.st-andrews.ac.uk/).
+    * The ARTwarp team and the Dolphin Acoustic Vertically Integrated Project have also been posting updated scripts on their [GitHub](https://github.com/dolphin-acoustics-vip/artwarp).
+2. If you want to use the Standalone versions, you can do so by installing the MATLAB Runtime Compiler [MCR](https://www.mathworks.com/products/compiler/matlab-runtime.html) for 2015a. This is free!
+    * After you have installed that, you can [download the standalone versions of the software](https://soundanalysis.wp.st-andrews.ac.uk/).
+
+
 # Beluga Contour Extraction Guide
 1. Prepare Your Selections
     * Ensure your selections have been saved as individual sound clips from Raven.
@@ -27,7 +35,6 @@
        * When saving contours, remember to add a suffix (e.g., ‘.1’ or ‘_1’) to the end of the filename. Beluga does not do this automatically, which could lead to overwriting previously saved whistles.
 
 ## Troubleshooting Common Beluga Issues
-Troubleshooting Common Issues
 1.	Spectrogram Not Displaying:
        * Settings Check: Ensure you have correctly calculated the spectrogram and that the display options are set to show the spectrogram view.
        * File Compatibility: Verify that the sound clip format is supported by Beluga (typically WAV or AIFF).
@@ -43,5 +50,26 @@ Troubleshooting Common Issues
 5.	Saving Errors:
        * Permissions: Confirm that you have write permissions for the folder where you are saving your contours.
        * Overwriting: If you are working with multiple whistles per file, make sure that you're getting the correct number of .ctr files. If you have too few in your folder, it's possible you're overwriting.
+
+# ARTwarp
+1. Run ARTwarp (either by opening the standalone version or by doing 'File > Set Path' to the source code location and typing 'ARTwarp' in the console).
+2. Load Frequency Contours
+    * Click on 'File' > 'Load Frequency Contours' and use the pop up to navigate to the folder containing your '.ctr' files.
+3. Categorize Whistles
+    * Click on 'File' > 'Run Categorisation'
+    * Decide on the vigilance that you want to use. In our work, we've found that 96% vigilance works the best for 1 or 2 species and 95% vigilance works best for 3 or 4 species. If you want to decide what Vigilance works best for your particular dataset, run ARTwarp over a range of Vigilance ranges and go through the 'vrc_artwarp.m' script on this GitHub to optimize for your dataset.
+    * Enter in the desired settings for Categorization.
+          * Bias = 0.00000100
+          * Learning Rate = 0.100
+          * Maximum Number of Categories = The number of contours you're inputting (so that there is room for every whistle to be its own category, if need be)
+          * Maximum Number of Iterations = 100
+          * Resample Contours = 10.00 ms
+4. Save Output
+    * ARTwarp will automatically save your output in the same directory as your contour files with the filename 'ARTwarp[vigilancerate]_[runnumber].mat'. 
+    * If you also want a .csv version of your results, you can click 'File' > 'Save Categorisation' if you are in the standalone version. If you are running the program in MATLAB, you can type the following line into the console:
+           writetable(struct2table(DATA), '[desired file name].csv')
+
+
+
 
 
