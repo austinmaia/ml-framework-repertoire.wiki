@@ -1,7 +1,7 @@
 Welcome to the Machine Learning Repertoire Framework wiki!
 
 This GitHub Wiki serves as a companion to the paper:
-"Characterizing Toothed Whale Vocal Repertoires: A Comparative Review of Bioacoustic Software Tools"
+"A computational framework to characterize and compare the vocal repertoires of toothed whales"
 
 ![figure1](https://github.com/user-attachments/assets/31a372a9-fe10-42bc-b618-4ff0bb969f60)
 
