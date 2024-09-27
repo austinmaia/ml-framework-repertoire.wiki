@@ -1,65 +1,78 @@
-1. Install DeepSqueak
-* Download DeepSqueak:
-     * Visit the [DeepSqueak GitHub page](https://github.com/DeepSqueak/DeepSqueak) and download the latest release suitable for your operating system.
-* Follow Installation Instructions:
-     * Unzip the downloaded file and follow the provided installation instructions for your OS.
-2. Open DeepSqueak
-* Launch the DeepSqueak application by double-clicking the executable file or navigating to the installation directory.
-3. Load Audio Files
-* Access the Load Function:
-     * Click on ‘File’ > ‘Open’ (or press CTRL+O).
-* Select Your Audio File:
-     * Navigate to the directory containing your sound files, select the desired file, and click ‘Open’.
-4. Configure Analysis Settings
-* Open the Analysis Settings Panel:
-     * Click on the ‘Settings’ tab or icon.
-* Adjust Parameters:
-     * Sample Rate: Ensure the sample rate matches that of your audio file (commonly 44.1 kHz or 48 kHz).
-     * Window Size: Set the analysis window size (e.g., 512 samples).
-     * Overlap: Adjust the overlap percentage (e.g., 50%).
-     * Frequency Range: Define the frequency range to focus on (e.g., 1-10 kHz).
-5. Run Detection
-* Initiate Detection:
-     * Click the ‘Detect’ button to start the analysis.
-     * The program will process the audio and identify potential vocalizations based on configured settings.
-6. Review Detection Results
-* Access the Results Window:
-     * After processing, results will appear in the ‘Results’ tab.
-* View Detected Events:
-     * Click on individual detections to see their waveforms, spectrograms, and details.
-7. Refine Detections
-* Edit Detection Parameters:
-     * Select a detection and use the ‘Edit’ option to adjust parameters, such as time windows or exclusion of false positives.
-* Adjust Detection Thresholds:
-     * Fine-tune the detection thresholds in the settings to improve accuracy.
-8. Save Detection Results
-* Export Your Findings:
-     * Click on ‘File’ > ‘Export Results’.
-     * Choose a suitable format (CSV, TXT, etc.) and specify the filename and location.
-9. Export Spectrograms and Waveforms
-* Save Spectrograms:
-     * For selected detections, click ‘Export’ > ‘Save Spectrogram’.
-     * Choose the image format (e.g., PNG, JPEG) and set the destination folder.
-10. Close the Application
-* After finishing your analysis, save all necessary results and close the DeepSqueak application.
+## Installation
+1. System Requirements
+    * Ensure your computer meets the system requirements for DeepSqueak. DeepSqueak runs on MATLAB 2019b or later. Install the latest version of MATLAB and add DeepSqueak by cloning the repository from [GitHub](https://github.com/DrCoffey/DeepSqueak).
+    * Install additional MATLAB toolboxes required by DeepSqueak, such as:
+      * Signal Processing Toolbox
+      * Image Processing Toolbox
+      * Deep Learning Toolbox
+2. Installing DeepSqueak
+    * Download DeepSqueak by cloning the repository or downloading a ZIP file from GitHub.
+      * Clone repository: git clone https://github.com/DrCoffey/DeepSqueak.git
+    * Add the DeepSqueak folder to the MATLAB path:
+      * Open MATLAB, and navigate to the DeepSqueak folder.
+      * Run the script DeepSqueak.m to initialize the program.
+3. Install Required Dependencies
+    * Install any additional dependencies if prompted by MATLAB. Use the following command for missing packages: matlab.addons.installer(‘ToolboxName’)
 
+## Inputting Sounds
+1. Open DeepSqueak
+    * Launch MATLAB and run the DeepSqueak.m file by typing DeepSqueak in the command window.
+2. Load Audio Files
+    * Click File > Load Audio Files from the main menu to browse and load your audio recordings. DeepSqueak supports files in WAV format.
+3. Set Audio Parameters
+    * After loading, set the audio sampling rate and file format parameters if required. By default, DeepSqueak assumes a 192 kHz sample rate, but adjust this according to your recording device specifications.
+4. Adjust Spectrogram Settings
+    * DeepSqueak will generate a spectrogram of the loaded file. You can adjust these parameters for better visualization:
+      * FFT length: 1024
+      * Frame length: 256
+      * Overlap: 75%
+5. Navigating the Spectrogram
+    * Use the mouse to scroll and zoom into the spectrogram for a better view of different time and frequency segments.
+6. Detecting Ultrasonic Vocalizations
+    * To detect vocalizations, go to Analyze > Detect Calls.
+      * Select detection parameters like Minimum Frequency, Maximum Frequency, Minimum Call Length, and Detection Threshold. These settings depend on the target vocalization range (e.g., for dolphins, typically 5-40 kHz).
+## Call Detection and Contour Tracing
+1. Call Detection
+    * Run the automated detection by clicking Start Detection. DeepSqueak will highlight detected calls on the spectrogram.
+    * You can review and manually adjust the detected regions if necessary.
+2. Trace Contours
+    * Once detection is complete, select Trace Calls from the analysis options to visualize the contours of detected vocalizations.
+      * Adjust contour settings, such as Minimum Amplitude Threshold and Smoothing Factor, for accurate contour tracing.
+3. Editing Detected Calls
+    * To modify or delete incorrect call detections:
+      * Edit individual call segments by clicking on them in the spectrogram and adjusting their boundaries or using the Delete Call option.
+4. Saving Data
+    * Once you are satisfied with the detected calls and contour traces, save your results by clicking Save Data. The output includes:
+      * Call detection data (.mat format)
+      * Call contour plots
 
-## Troubleshooting Common Issues
-1.	No Detections Found:
-* Check Settings: Ensure that the analysis settings (sample rate, frequency range) match the audio characteristics.
-* Signal Quality: Verify that the audio file contains clear vocalizations; low-quality recordings may hinder detection.
-2.	False Positives:
-* Adjust Thresholds: Lower the detection thresholds to minimize false detections.
-* Refine Frequency Range: Focus on the frequency ranges typical of the calls you want to detect.
-3.	Software Crashes or Freezes:
-* Check System Requirements: Make sure your computer meets the system requirements for DeepSqueak.
-* Update Software: Ensure you are using the latest version of DeepSqueak.
-4.	Export Issues:
-* File Format Compatibility: Ensure the file formats you are exporting to are supported and compatible with your intended use.
-* Permissions: Verify you have the necessary permissions to save files in the selected directory.
-5.	Spectrograms Not Displaying Correctly:
-* Re-run Detection: Restarting the analysis can sometimes resolve display issues.
-* Review Analysis Settings: Make sure the settings match the expected characteristics of the detected sounds.
-6.	Difficulty Navigating Results:
-* Use Filters: Utilize filtering options in the results window to better manage and view specific detections.
-* Sort Columns: Click on column headers in the results table to sort by relevant attributes (e.g., time, frequency).
+## Analyzing Calls
+1. Access Call Data for Analysis
+    * Open previously saved call data files by going to File > Load Detection Data.
+2. Running Analysis on Detected Calls
+    * Under the Analysis tab, you can perform various analyses on the detected vocalizations, including:
+      * Call parameters extraction: Calculates parameters such as duration, frequency, and amplitude.
+      * Clustering: Classify vocalizations into different call types using machine learning algorithms.
+3. Deep Learning Model for Call Classification
+    * DeepSqueak includes a pre-trained deep learning model for automatic classification of vocalizations.
+      * To classify detected calls, go to Analyze > Classify Calls.
+      * Review classification results and adjust settings as needed.
+4. Customizing Models
+    * For advanced users, DeepSqueak allows you to train custom deep learning models using your own labeled datasets.
+      * Go to Train > Train New Network to begin the process.
+
+Troubleshooting Common DeepSqueak Issues
+1. Audio Files Not Loading
+    * File Format: Ensure that the audio files are in WAV format and are not corrupted.
+    * Path Issues: Double-check the file paths to make sure MATLAB can access them correctly.
+2. Spectrogram Display Issues
+    * Sampling Rate Mismatch: Verify that the sampling rate set in DeepSqueak matches that of your audio recordings.
+    * Display Settings: Adjust the FFT length and frame overlap settings if the spectrogram is not displaying clearly.
+3. Poor Call Detection
+    * Incorrect Parameters: Revisit detection parameters such as frequency range, call length, and detection threshold. Ensure that they match the vocalization type.
+    * Background Noise: Excessive background noise can interfere with call detection. Preprocess audio files to reduce noise if necessary.
+4. Model Errors During Classification
+    * Outdated Model: Ensure the deep learning model used is compatible with the version of DeepSqueak you are running.
+    * Insufficient Training Data: If using a custom model, make sure you have enough labeled examples to train the model effectively.
+5. MATLAB Crashes
+    * Memory Limitations: Large datasets can cause MATLAB to crash. Consider splitting large files into smaller segments or increasing your system's RAM allocation in MATLAB preferences.
