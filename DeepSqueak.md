@@ -1,4 +1,3 @@
-# DeepSqueak User Guide
 1. Install DeepSqueak
 * Download DeepSqueak:
      * Visit the [DeepSqueak GitHub page](https://github.com/DeepSqueak/DeepSqueak) and download the latest release suitable for your operating system.
