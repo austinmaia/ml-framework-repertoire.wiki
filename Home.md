@@ -30,17 +30,17 @@ This Wiki is designed to:
 # Software Tools Overview
 Below is a brief description of each tool reviewed in our study. Click on the links for detailed user guides and installation instructions:
 
-[Luscinia](https://github.com/austinmaia/ml-framework-repertoire/wiki/Home/_edit#): A bioacoustics analysis tool well-suited for manual contour detection and tracing. It features robust tools for extracting frequency and temporal features, and built-in multivariate analyses for repertoire similarity.
+[Luscinia](https://github.com/austinmaia/ml-framework-repertoire/wiki/Luscinia): A bioacoustics analysis tool well-suited for manual contour detection and tracing. It features robust tools for extracting frequency and temporal features, and built-in multivariate analyses for repertoire similarity.
 
-[Beluga](https://github.com/austinmaia/ml-framework-repertoire/wiki/Home/_edit#): A semi-automated software specializing in the detection and categorization of acoustic contours. Its machine learning features strike a balance between automation and manual oversight.
+[Beluga](https://github.com/austinmaia/ml-framework-repertoire/wiki/Beluga-and-ARTwarp): A semi-automated software specializing in the detection and categorization of acoustic contours. Its machine learning features strike a balance between automation and manual oversight.
 
-[ARTwarp](https://github.com/austinmaia/ml-framework-repertoire/wiki/Home/_edit#): Focuses on fully automated contour similarity-based categorization. It offers flexible settings for defining similarity thresholds, making it a powerful tool for acoustic categorization.
+[ARTwarp](https://github.com/austinmaia/ml-framework-repertoire/wiki/Beluga-and-ARTwarp#artwarp): Focuses on fully automated contour similarity-based categorization. It offers flexible settings for defining similarity thresholds, making it a powerful tool for acoustic categorization.
 
-[DeepSqueak](https://github.com/austinmaia/ml-framework-repertoire/wiki/Home/_edit#): A machine-learning-driven package for semi-automated contour detection and classification. It excels in speed and ease of use while providing accurate contour categorization across large datasets.
+[DeepSqueak](https://github.com/austinmaia/ml-framework-repertoire/wiki/DeepSqueak): A machine-learning-driven package for semi-automated contour detection and classification. It excels in speed and ease of use while providing accurate contour categorization across large datasets.
 
-[PAMGuard](https://github.com/austinmaia/ml-framework-repertoire/wiki/Home/_edit#): Designed primarily for passive acoustic monitoring, this tool automates call detection but may require extensive post-processing for contour extraction and categorization.
+[PAMGuard](https://github.com/austinmaia/ml-framework-repertoire/wiki/PAMGUARD): Designed primarily for passive acoustic monitoring, this tool automates call detection but may require extensive post-processing for contour extraction and categorization.
 
-[SASLab](https://github.com/austinmaia/ml-framework-repertoire/wiki/Home/_edit#): A comprehensive bioacoustic analysis package that includes fully automated detection and contour extraction tools but requires additional customization for optimal performance in vocal repertoire studies.
+[SASLab](https://github.com/austinmaia/ml-framework-repertoire/wiki/SASLab-Pro): A comprehensive bioacoustic analysis package that includes fully automated detection and contour extraction tools but requires additional customization for optimal performance in vocal repertoire studies.
 
 ![Presentation1](https://github.com/user-attachments/assets/9d1236f8-37bf-48f3-820b-a63dea41f108)
 
@@ -61,11 +61,11 @@ All methods produced consistent species rankings, but we recommend the use of Hi
 
 # How to Use This Wiki
 
-[User Guides](https://github.com/austinmaia/ml-framework-repertoire/wiki/Home/_edit#): Detailed walkthroughs on inputting, processing, and analyzing sound files using each tool.
+[User Guides](https://github.com/austinmaia/ml-framework-repertoire/wiki/Home/): Detailed walkthroughs on inputting, processing, and analyzing sound files using each tool.
 
-[Supplementary Scripts](https://github.com/austinmaia/ml-framework-repertoire/wiki/Home/_edit#): Ready-to-use scripts for replicating the analyses described in the paper.
+[Supplementary Scripts](https://github.com/austinmaia/ml-framework-repertoire/tree/main/scripts): Ready-to-use scripts for replicating the analyses described in the paper.
 
-[Troubleshooting](https://github.com/austinmaia/ml-framework-repertoire/wiki/Home/_edit#): Common issues and solutions encountered when working with these software tools.
+Troubleshooting: Common issues and solutions encountered when working with these software tools.
 
 # Getting Started
 For researchers new to bioacoustic analysis, we recommend starting with our [Raven Pro User Guide](https://github.com/austinmaia/ml-framework-repertoire/wiki/Home/_edit#) for manual contour detection. This guide provides a straightforward introduction to the practical application of  acoustics.
