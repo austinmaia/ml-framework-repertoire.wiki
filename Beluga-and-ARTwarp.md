@@ -68,7 +68,22 @@
     * ARTwarp will automatically save your output in the same directory as your contour files with the filename 'ARTwarp[vigilancerate]_[runnumber].mat'. 
     * If you also want a .csv version of your results, you can click 'File' > 'Save Categorisation' if you are in the standalone version. If you are running the program in MATLAB, you can type the following line into the console:
            writetable(struct2table(DATA), '[desired file name].csv')
-
+## Troubleshooting Common Beluga Issues
+1.	File Not Loading:
+    * File Format: Ensure the input files are in a supported format (.ctr).
+    * Path Issues: Check that the file path does not contain any special characters or spaces.
+2.	Analysis Not Running:
+    * Settings Check: Confirm that all required settings are configured correctly before running the analysis.
+    * MATLAB Errors: Look for any error messages in MATLAB’s command window that might indicate missing dependencies.
+    * .ctr file issues: Sometimes there will be one or two corrupted .ctr files that display a length of 0 that cause issues with ARTwarp. If ARTwarp randomly stops in the middle of a run and will not restart, try running the ‘find_problem_contours.m’ script that is located on the project GitHub.
+3.	Output Not Displaying:
+    * Display Options: Ensure you have the correct display settings enabled to visualize the analysis output – sometimes you might need to plot the output separately for a large dataset.
+4.	Export Errors:
+    * Permissions: Verify that you have write permissions for the destination folder where results are being saved.
+    * File Naming Conflicts: If you encounter issues, ensure that file names are unique to prevent overwriting previous results.
+5.	Performance Issues:
+    * Memory Management: Close other applications to free up memory if ARTwarp is running slowly.
+    * Data Size: For large datasets, consider processing smaller segments to improve performance or try the updated ARTwarp iteration on their [GitHub](https://github.com/dolphin-acoustics-vip/artwarp).
 
 
 
