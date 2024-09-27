@@ -62,7 +62,9 @@ All methods produced consistent species rankings, but we recommend the use of Hi
 # How to Use This Wiki
 
 [User Guides](https://github.com/austinmaia/ml-framework-repertoire/wiki/Home/_edit#): Detailed walkthroughs on inputting, processing, and analyzing sound files using each tool.
+
 [Supplementary Scripts](https://github.com/austinmaia/ml-framework-repertoire/wiki/Home/_edit#): Ready-to-use scripts for replicating the analyses described in the paper.
+
 [Troubleshooting](https://github.com/austinmaia/ml-framework-repertoire/wiki/Home/_edit#): Common issues and solutions encountered when working with these software tools.
 
 # Getting Started
