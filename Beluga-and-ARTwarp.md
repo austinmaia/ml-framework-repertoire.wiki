@@ -59,7 +59,7 @@
     * Click on 'File' > 'Run Categorisation'
     * Decide on the vigilance that you want to use. In our work, we've found that 96% vigilance works the best for 1 or 2 species and 95% vigilance works best for 3 or 4 species. If you want to decide what Vigilance works best for your particular dataset, run ARTwarp over a range of Vigilance ranges and go through the 'vrc_artwarp.m' script on this GitHub to optimize for your dataset.
     * Enter in the desired settings for Categorization.
-          * Bias = 0.00000100
+          **  Bias = 0.00000100
           * Learning Rate = 0.100
           * Maximum Number of Categories = The number of contours you're inputting (so that there is room for every whistle to be its own category, if need be)
           * Maximum Number of Iterations = 100
