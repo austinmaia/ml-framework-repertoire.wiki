@@ -4,7 +4,7 @@ o	Ensure you have a compatible operating system and the latest version of Luscin
 2.	Database Access
 o	If the Luscinia database is on a shared network drive, avoid opening it on two computers simultaneously to prevent data corruption.
 
-Inputting sounds
+## Inputting sounds
 1.	Open Luscinia
 o	Launch the Luscinia application.
 2.	Select or Create a Database
